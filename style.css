@@ -202,6 +202,7 @@ body
     width:100%;
     margin:auto;
     display: flex;
+    align-items: center;
 }
 .project-grid
 {
@@ -209,6 +210,7 @@ body
     gap: 30px;
     justify-content: flex-start;
     flex-wrap: wrap;
+    
 }
 .project-box
 {
